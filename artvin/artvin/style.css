@@ -1,0 +1,208 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.yesil {
+    background: #42b06f;
+    height: 40px;
+}
+
+.lacivert {
+    background: #2d3e50;
+}
+
+.container {
+    width: 1200px;
+    margin: auto auto;
+    display: flex;
+}
+
+.logoContainer {
+    flex: 2;
+
+}
+
+.menuContainer {
+    height:120px ;
+    flex: 3;
+}
+
+.siteAdiContainer{
+    display: flex;
+}
+.logo{
+    flex:1;
+    padding-top:10px;
+    padding-right: 10px;
+}
+.siteYazi{
+    flex: 9;
+    color:white;
+}
+
+.anaMenu{
+    margin:0;
+    padding:0;
+    list-style: none;
+}
+.anaMenu li{
+    display: inline-block;
+}
+.anaMenu li a
+{
+    display: inline-block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.menuContainer nav{
+    position: relative;
+    margin-top:40px;
+    text-align: right;
+}
+
+.anaMenu li:hover{
+    background: #42b06f;
+    border-radius: 25px;
+}
+.w100{
+    width: 100%;
+}
+
+.kutu{
+    background: #2d3e50;
+    flex: 1;
+    margin:8px;
+    color:white;;
+    font-size:36px;
+    text-align: center;
+    padding:50px 5px;
+
+}
+
+.kutu:hover{
+    background: #0b4889;
+    cursor:pointer;
+}
+
+.duyurular{
+    flex: 1;
+    padding-right: 10px;
+}
+.etkinlikler{
+    flex: 1;
+    padding-left: 10px;
+}
+
+.duyurular ul{
+    margin:0;
+    padding: 0;
+    list-style: none;
+}
+.duyurular ul li{
+    padding: 20px 0;
+    border-bottom:1px solid #a9a9a9;
+}
+
+.duyurular ul li:hover{
+    background: #d6e9e1;
+
+}
+.duyurular ul li a{
+    text-decoration: none;
+    color: #2f2f2f;
+    padding: 10px;
+}
+
+.etkinlikItem{
+    display: flex;
+    border-bottom: 1px solid #a9a9a9;
+}
+.etkinlikFoto{
+    flex: 1;
+}
+.etkinlikMetin{
+    flex: 8;
+}
+.etkinlikFoto img{
+    width: 60px;
+}
+
+.ustFooter{
+    background: #2d3e50;
+    color:white;
+}
+.altFooter{
+    background: #1d2b39;
+    color:white;
+}
+.sol, .sag, .orta{
+    flex:1;
+    padding:30px 0;
+}
+
+.orta nav ul li a{
+    display: inline-block;
+    color:white;
+    text-decoration: none;
+    padding: 3px 0;
+    list-style: none;
+}
+.socialMedia{
+    background: #42b06f;
+    display: inline-block;
+    padding:15px;
+    border-radius: 30px;
+    color:#1d2b39;
+    margin-right: 5px;
+}
+.youtube{
+    background: #42b06f;
+    display: inline-block;
+    padding:15px;
+    border-radius: 30px;
+    color:#1d2b39;
+    margin-right: 5px;
+}
+.ınstegram{
+    background: #42b06f;
+    display: inline-block;
+    padding:15px;
+    border-radius: 30px;
+    color:#1d2b39;
+    margin-right: 5px;
+}
+
+.socialMedia:hover{
+    background: white;
+    color: darkblue;
+}
+
+.youtube:hover{
+    background: white;
+    color: red;
+}
+
+.ınstegram:hover{
+    background: white;
+    color: #ff4d00;
+}
+.orta nav ul a:hover{
+    color: #42b06f;
+    background: #2d3e50;
+
+}
+.orta nav ul{
+    list-style: none;
+}
+.orta nav ul li a::before{
+    content: "✦ ";
+    color: #1c5a21;
+    margin-right: 8px;
+    font-weight: bold;
+}

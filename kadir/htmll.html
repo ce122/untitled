@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Fotoğraf Değiştirici</title>
+    <style>
+        #resim-konteyner { text-align: center; margin-top: 20px; }
+        img { max-width: 300px; height: auto; border: 2px solid #ddd; padding: 5px; }
+        button { margin-top: 10px; padding: 10px 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div id="resim-konteyner">
+    <!-- Başlangıç resmi -->
+    <img id="aktifResim" src="resim1.jpg" alt="Fotoğraf">
+    <br>
+    <!-- Buton -->
+    <button id="degistirBtn" onclick="resmiDegistir()">Sonraki Fotoğraf</button>
+</div>
+
+<script>
+    // Resim yollarının olduğu dizi
+    const resimler = ["resim1.jpg", "resim2.jpg", "resim3.jpg"];
+    let mevcutIndex = 0;
+
+    function resmiDegistir() {
+        mevcutIndex++; // Bir sonraki resme geç
+
+        // Eğer son resimden sonra başa dönmek isterseniz:
+        if (mevcutIndex >= resimler.length) {
+            mevcutIndex = 0;
+        }
+
+        // Resim kaynağını güncelle
+        document.getElementById("aktifResim").src = resimler[mevcutIndex];
+    }
+</script>
+
+</body>
+</html>

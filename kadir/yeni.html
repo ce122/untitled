@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    // 1. Bir ogrenciler adlı dizi oluşturun ve içine en az 5 öğrencinin adını ekleyin.
+    // Beklenen çıktıdaki isimleri kullanarak dizimizi oluşturuyoruz.
+    let ogrenciler = ["Ahmet", "Ayşe", "Mehmet", "Elif", "Can"];
+
+    // 2. selamla(ogrenciAdi) adında bir fonksiyon yazın.
+    function selamla(ogrenciAdi) {
+        // Şablon literal (template literal - backtick işareti ``) kullanarak metni birleştiriyoruz.
+        return `Merhaba, ${ogrenciAdi}! Dersimize hoş geldin.`;
+    }
+
+    // 3. tumOgrencileriSelamla() adında bir başka fonksiyon tanımlayın.
+    function tumOgrencileriSelamla() {
+        // Döngü kullanarak dizideki her bir öğrenci için selamla fonksiyonunu çağırıyoruz.
+        for (let i = 0; i < ogrenciler.length; i++) {
+            console.log(selamla(ogrenciler[i]));
+        }
+
+        /* Alternatif ve daha modern bir yöntem olarak forEach de kullanılabilirdi:
+        ogrenciler.forEach(ogrenci => console.log(selamla(ogrenci)));
+        */
+    }
+
+    // Fonksiyonu çağırarak ilk baştaki selamlama mesajlarını ekrana yazdırıyoruz.
+    tumOgrencileriSelamla();
+
+    // 4. Dizisine bir öğrenci ekleyin (örneğin "Zeynep") ve ilk öğrenciyi silin.
+    ogrenciler.push("Zeynep"); // push() metodu dizinin SONUNA eleman ekler.
+    ogrenciler.shift();        // shift() metodu dizinin BAŞINDAKİ ilk elemanı siler.
+
+    // 5. Güncellenmiş dizinin uzunluğunu ve tüm elemanlarını console'a yazdırın.
+    console.log("Güncel öğrenci listesi:");
+    console.log(ogrenciler);
+    console.log(`Toplam öğrenci sayısı: ${ogrenciler.length}`);
+</script>
+
+</body>
+</html>
